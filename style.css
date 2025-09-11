@@ -5,9 +5,7 @@ body {
     font-family: 'Roboto', sans-serif;
 }
 
-img {
-
-}
+img {}
 
 ul {
     list-style: none
@@ -25,7 +23,7 @@ button {
     padding: 5px 22px;
     border: 0;
     font-weight: bold;
-    color:#f9faf8;
+    color: #f9faf8;
 
 }
 
@@ -61,6 +59,7 @@ button {
     display: flex;
     padding-top: 75px;
     padding-bottom: 75px;
+    gap: 50px;
 }
 
 
@@ -70,7 +69,9 @@ button {
     display: flex;
     flex-direction: column;
     gap: 10px;
-
+    height: 300px;
+    flex: 1;
+    
 }
 
 .website_title {
@@ -84,16 +85,15 @@ button {
 .website_info {
 
     font-size: 16px;
-    color:  #f9faf8b7;
+    color: #f9faf8b7;
 }
 
-.top_button {
 
-
-}
 
 .item_1 {
-    background-color: grey;
+    padding-bottom: 100px;
+    padding-left: 250px;
+    padding-right: 250px;
 
 }
 
@@ -117,4 +117,83 @@ button {
     display: flex;
 
 
+}
+
+.portrait_info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.portrait_text {
+    text-align: center;
+}
+
+.image_info_i1 {
+    border-radius: 10px;
+    border: 5px solid #3882f6;
+    width: 150px;
+    height: auto;
+}
+
+.quote {
+
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    padding: 100px 300px;
+
+}
+
+.quote_text {
+
+    font-style: italic;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.author {
+    padding-right: 45px;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: right;
+}
+
+.item_3 {
+
+    background-color: #3882f6;
+    padding: 50px 125px;
+    margin: 85px 175px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.left_side_text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.lt1 {
+
+    font-weight: bold;
+    color: white;
+    font-size: 20px;
+}
+
+.lt2 {
+    color: white;
+    font-size: 15px;
+
+}
+
+.right_side {
+    border-color: white;
+    border: 2px solid white;
+    padding: 0px 30px;
 }
