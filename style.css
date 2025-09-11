@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto', sans-serif;
+}
+
+img {
+
+}
+
+ul {
+    list-style: none
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7ebc7;
+}
+
+button {
+
+    background-color: #3882f6;
+    border-radius: 6px;
+    padding: 5px 22px;
+    border: 0;
+    font-weight: bold;
+    color:#f9faf8;
+
+}
+
+.top {
+
+    background-color: #1f2937;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_logo {
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: bold;
+
+}
+
+.right_links {
+    font-size: 18px;
+    display: flex;
+    gap: 15px;
+}
+
+.welcome_info {
+
+    display: flex;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+
+
+.user_sign_up {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.website_title {
+
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+
+}
+
+.website_info {
+
+    font-size: 16px;
+    color:  #f9faf8b7;
+}
+
+.top_button {
+
+
+}
+
+.item_1 {
+    background-color: grey;
+
+}
+
+.info {
+
+    display: flex;
+    flex-direction: column;
+}
+
+.info_title {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    margin: 35px;
+    align-self: center;
+
+}
+
+.portraits {
+
+    display: flex;
+
+
+}
