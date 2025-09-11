@@ -71,7 +71,7 @@ button {
     gap: 10px;
     height: 300px;
     flex: 1;
-    
+
 }
 
 .website_title {
@@ -195,5 +195,13 @@ button {
 .right_side {
     border-color: white;
     border: 2px solid white;
-    padding: 0px 30px;
+    padding: 10px 30px;
+}
+
+.footer {
+    text-align: center;
+    background-color: #1F2937;
+    color: #f9faf8b7;
+    padding: 35px 100px;
+
 }
